@@ -1,4 +1,4 @@
-import photo from '../assets/photo.jpg';
+import Photo from '../assets/Photo.jpg';
 
 // Replace src/assets/photo.jpg with your own picture (square, 600x600 or larger works best).
 export default function PhotoFrame() {
@@ -7,7 +7,7 @@ export default function PhotoFrame() {
       <span className="orbit" aria-hidden="true" />
       <span className="dots" aria-hidden="true" />
       <div className="ring">
-        <div className="gap"><img src={photo} alt="Portrait of Abinaya M" /></div>
+        <div className="gap"><img src={Photo} alt="Portrait of Abinaya M" /></div>
       </div>
       <span className="float f1">NestJS</span>
       <span className="float f2">Couchbase</span>
